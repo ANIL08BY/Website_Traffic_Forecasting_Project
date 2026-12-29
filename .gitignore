@@ -1,0 +1,29 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Streamlit & environment secrets
+.env
+.streamlit/secrets.toml
+
+# Local saved model directories & binary weights (hosted on Hugging Face Hub)
+saved_models_google_stock/
+saved_models_website_traffic/
+saved_models_netflix/
+*.pkl
+*.joblib
+*.keras
+*.h5
+
+# OS metadata
+.DS_Store
+Thumbs.db
